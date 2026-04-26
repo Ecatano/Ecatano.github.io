@@ -1,0 +1,111 @@
+/* ------------------------------------------------
+   1. SECCIÓN HÉROE / BIENVENIDA
+   ------------------------------------------------ */
+
+/* Fondo degradado institucional para el banner */
+.hero-section {
+  background: linear-gradient(135deg, #1a3a5c 0%, #0d6efd 100%);
+  min-height: 380px;
+  display: flex;
+  align-items: center;
+}
+
+/* Sombra sutil en el título principal */
+.hero-section h1 {
+  text-shadow: 0 2px 8px rgba(0, 0, 0, 0.25);
+  color: #ffffff;
+}
+
+/* Párrafo de descripción en el héroe */
+.hero-section .lead {
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* ------------------------------------------------
+   2. ESTADÍSTICAS
+   ------------------------------------------------ */
+
+/* Efecto hover en cada estadística */
+.stat-item {
+  border-radius: 10px;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.stat-item:hover {
+  background-color: #e7f1ff;
+  transform: translateY(-4px);
+}
+
+/* ------------------------------------------------
+   3. SECCIÓN "¿QUIÉNES SOMOS?"
+   ------------------------------------------------ */
+
+/* Separador de sección alineado a la izquierda */
+.seccion-separador.ms-0 {
+  margin-left: 0 !important;
+  margin-right: auto;
+}
+
+/* ------------------------------------------------
+   4. GALERÍA DE IMÁGENES
+   ------------------------------------------------ */
+
+/* Altura uniforme para todas las imágenes de la galería */
+.card-img-top {
+  height: 200px;
+  object-fit: cover;
+  transition: transform 0.35s ease;
+}
+
+/* Zoom suave al pasar el cursor sobre la imagen */
+.card:hover .card-img-top {
+  transform: scale(1.05);
+}
+
+/* Ocultar desbordamiento en la card para el zoom */
+.card {
+  overflow: hidden;
+}
+
+/* ------------------------------------------------
+   5. TARJETAS DE CURSOS DESTACADOS
+   ------------------------------------------------ */
+
+/* Transición suave en hover de cada tarjeta */
+.card.rounded-4 {
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card.rounded-4:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 28px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Icono principal en tarjetas de cursos */
+.card-body .bi {
+  transition: color 0.2s ease;
+}
+
+.card-body:hover .bi {
+  color: #0b5ed7 !important;
+}
+
+/* ------------------------------------------------
+   6. RESPONSIVE — AJUSTES MÓVIL
+   ------------------------------------------------ */
+
+/* En pantallas pequeñas, reducir el héroe */
+@media (max-width: 576px) {
+  .hero-section {
+    min-height: 280px;
+    padding: 2rem 0;
+  }
+
+  .hero-section h1 {
+    font-size: 1.6rem;
+  }
+
+  .hero-section .lead {
+    font-size: 1rem;
+  }
+}

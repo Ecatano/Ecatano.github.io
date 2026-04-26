@@ -1,0 +1,127 @@
+
+/* Fondo degradado para el banner de servicios */
+.page-header {
+  background: linear-gradient(135deg, #0f4c75 0%, #1b6ca8 100%);
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.page-header h1 {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+}
+
+.page-header .lead {
+  color: rgba(255, 255, 255, 0.90);
+}
+
+/* ------------------------------------------------
+   2. TABLA DE CURSOS
+   ------------------------------------------------ */
+
+/* Encabezado de tabla con color institucional */
+.table thead.table-dark th {
+  background-color: #1a3a5c !important;
+  color: #ffffff;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+  border-color: #2a5080;
+}
+
+/* Filas con transición suave al hacer hover */
+.table tbody tr {
+  transition: background-color 0.2s ease;
+}
+
+/* Resalte de fila al pasar el cursor */
+.table-hover tbody tr:hover {
+  background-color: #e8f0fe !important;
+  cursor: default;
+}
+
+/* Celda de nombre del curso en negrita */
+.table tbody td:nth-child(2) {
+  font-weight: 500;
+  color: #1a3a5c;
+}
+
+/* ------------------------------------------------
+   3. LISTA ORDENADA DE SERVICIOS
+   ------------------------------------------------ */
+
+/* Ítem de lista con efecto hover */
+.list-group-item.shadow-sm {
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.list-group-item.shadow-sm:hover {
+  transform: translateX(6px);
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* ------------------------------------------------
+   4. TARJETA DE INSCRIPCIÓN (aside)
+   ------------------------------------------------ */
+
+/* Borde superior decorativo en la tarjeta */
+.card.rounded-4 {
+  border-top: 4px solid #0d6efd !important;
+  transition: box-shadow 0.3s ease;
+}
+
+.card.rounded-4:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.12) !important;
+}
+
+/* Pasos numerados en la tarjeta */
+.list-group-flush .list-group-item {
+  font-size: 0.95rem;
+  color: #495057;
+}
+
+/* ------------------------------------------------
+   5. SECCIÓN DE VIDEO
+   ------------------------------------------------ */
+
+/* Sombra y borde redondeado para el iframe del video */
+.ratio.rounded-4 {
+  border: 3px solid #dee2e6;
+}
+
+/* Sombra suave al pasar el cursor sobre el video */
+.ratio:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+  transition: box-shadow 0.3s ease;
+}
+
+/* ------------------------------------------------
+   6. BADGES PERSONALIZADOS
+   ------------------------------------------------ */
+
+/* Tamaño uniforme para los badges de la tabla */
+.table .badge {
+  font-size: 0.78rem;
+  padding: 5px 10px;
+  border-radius: 20px;
+}
+
+/* ------------------------------------------------
+   7. RESPONSIVE — AJUSTES MÓVIL
+   ------------------------------------------------ */
+
+@media (max-width: 576px) {
+  .page-header {
+    min-height: 150px;
+    padding: 1.5rem 0;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  /* Tabla con scroll horizontal en móvil */
+  .table-responsive {
+    font-size: 0.85rem;
+  }
+}

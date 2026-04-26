@@ -1,0 +1,151 @@
+/* Fuente principal del sitio */
+body {
+  font-family: 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #212529;
+}
+
+/* Títulos con peso visual consistente */
+h1, h2, h3, h4, h5, h6 {
+  font-weight: 700;
+  color: #1a3a5c;
+}
+
+/* ------------------------------------------------
+   2. ACCESIBILIDAD
+   ------------------------------------------------ */
+
+/* Foco visible para navegación por teclado */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #0d6efd;
+  outline-offset: 2px;
+}
+
+/* Texto de solo lectura para lectores de pantalla */
+.sr-only-custom {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+/* ------------------------------------------------
+   3. FIGURAS E IMÁGENES
+   ------------------------------------------------ */
+
+/* Figura con borde sutil y sombra para galería */
+figure {
+  margin: 0;
+  overflow: hidden;
+  border-radius: 8px;
+}
+
+figure img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;           /* Recorte uniforme sin deformar */
+  transition: transform 0.3s ease;
+}
+
+figure img:hover {
+  transform: scale(1.04);      /* Zoom suave al pasar el cursor */
+}
+
+figcaption {
+  font-size: 0.875rem;
+  color: #6c757d;
+  text-align: center;
+  padding: 6px 0;
+}
+
+/* ------------------------------------------------
+   4. HEADER / NAVBAR
+   ------------------------------------------------ */
+
+/* Color institucional para la barra de navegación */
+.navbar-institucional {
+  background-color: #1a3a5c;
+}
+
+.navbar-institucional .navbar-brand,
+.navbar-institucional .nav-link {
+  color: #ffffff !important;
+}
+
+.navbar-institucional .nav-link:hover {
+  color: #90caf9 !important;
+}
+
+/* ------------------------------------------------
+   5. FOOTER
+   ------------------------------------------------ */
+
+footer {
+  background-color: #1a3a5c;
+  color: #cfd8dc;
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #90caf9;
+  text-decoration: none;
+}
+
+footer a:hover {
+  color: #ffffff;
+  text-decoration: underline;
+}
+
+/* ------------------------------------------------
+   6. UTILIDADES MÍNIMAS
+   ------------------------------------------------ */
+
+/* Separador de secciones */
+.seccion-separador {
+  border-top: 3px solid #0d6efd;
+  width: 60px;
+  margin: 0 auto 1.5rem auto;
+}
+
+/* Scroll suave al usar enlaces internos */
+html {
+  scroll-behavior: smooth;
+}
+/* ------------------------------------------------
+   BOTÓN FLOTANTE WHATSAPP
+   ------------------------------------------------ */
+
+.btn-whatsapp-flotante {
+  position: fixed;
+  bottom: 30px;
+  right: 30px;
+  background-color: #25d366;
+  color: #ffffff;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 1.8rem;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+  z-index: 1070;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  text-decoration: none;
+}
+
+.btn-whatsapp-flotante:hover {
+  transform: scale(1.1);
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.3);
+  color: #ffffff;
+}

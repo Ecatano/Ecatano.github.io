@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+  <!-- ================================================
+       Metadatos del documento
+  ================================================ -->
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Certificaciones de Enfermería Online - Formación profesional en salud con certificados de validez nacional">
+  <meta name="keywords" content="enfermería, certificaciones, online, salud, cursos virtuales, formación profesional">
+  <meta name="author" content="Certificaciones de Enfermería Online">
+  <title>Inicio | Certificaciones de Enfermería Online</title>
+
+  <!-- Bootstrap 5 CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+        rel="stylesheet"
+        integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH"
+        crossorigin="anonymous">
+
+  <!-- Bootstrap Icons CDN -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css"
+        rel="stylesheet">
+
+  <!-- Estilos compartidos -->
+  <link rel="stylesheet" href="css/main.css">
+
+  <!-- Estilos propios de esta página -->
+  <link rel="stylesheet" href="css/index.css">
+</head>
+
+<body>
+
+  <!-- ================================================
+       AVISO DE COOKIES
+  ================================================ -->
+  <div id="avisoCookies"
+       class="position-fixed bottom-0 start-0 end-0 bg-dark text-white p-3 d-flex
+              justify-content-between align-items-center flex-wrap gap-2"
+       style="z-index: 1080;"
+       role="alert"
+       aria-live="polite">
+    <span class="small">
+      <i class="bi bi-cookie me-2" aria-hidden="true"></i>
+      Usamos cookies para mejorar tu experiencia en el sitio.
+      <a href="#" class="text-warning text-decoration-underline ms-1" title="Política de privacidad">
+        Política de privacidad
+      </a>
+    </span>
+    <div class="d-flex gap-2">
+      <button id="btnAceptarCookies"
+              class="btn btn-warning btn-sm"
+              title="Aceptar cookies">
+        Aceptar
+      </button>
+      <button id="btnRechazarCookies"
+              class="btn btn-outline-light btn-sm"
+              title="Rechazar cookies">
+        Rechazar
+      </button>
+    </div>
+  </div>
+
+  <!-- ================================================
+       BARRA DE NAVEGACIÓN
+  ================================================ -->
+  <header>
+    <nav class="navbar navbar-expand-lg navbar-institucional shadow-sm" aria-label="Navegación principal">
+      <div class="container">
+
+        <a class="navbar-brand fw-bold fs-5" href="index.html" title="Ir al inicio">
+          <i class="bi bi-heart-pulse-fill me-2" aria-hidden="true"></i>
+          Certificaciones Enfermería
+        </a>
+
+        <button class="navbar-toggler border-light" type="button"
+                data-bs-toggle="collapse"
+                data-bs-target="#menuPrincipal"
+                aria-controls="menuPrincipal"
+                aria-expanded="false"
+                aria-label="Abrir menú de navegación">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menuPrincipal">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item">
+              <a class="nav-link active" aria-current="page"
+                 href="index.html" title="Página de inicio">
+                <i class="bi bi-house-fill me-1" aria-hidden="true"></i>Inicio
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/servicios.html" title="Ver nuestros cursos">
+                <i class="bi bi-journal-medical me-1" aria-hidden="true"></i>Servicios
+              </a>
+            </li>
+            <li class="nav-item">
+              <a class="nav-link" href="pages/contacto.html" title="Contáctanos">
+                <i class="bi bi-envelope-fill me-1" aria-hidden="true"></i>Contacto
+              </a>
+            </li>
+          </ul>
+        </div>
+
+      </div>
+    </nav>
+  </header>
+
+  <!-- ================================================
+       CONTENIDO PRINCIPAL
+  ================================================ -->
+  <main>
+
+    <!-- HÉROE -->
+    <section class="hero-section text-white text-center py-5" aria-labelledby="titulo-bienvenida">
+      <div class="container py-4">
+        <h1 id="titulo-bienvenida" class="display-5 fw-bold mb-3">
+          Bienvenidos a Certificaciones de Enfermería Online
+        </h1>
+        <p class="lead mb-4 mx-auto" style="max-width: 700px;">
+          Formación profesional certificada para el personal de salud.
+          Programas virtuales flexibles, diseñados por expertos del sector.
+        </p>
+        <div class="d-flex justify-content-center gap-3 flex-wrap">
+          <a href="pages/servicios.html" class="btn btn-light btn-lg px-4" title="Ver catálogo de cursos">
+            <i class="bi bi-journal-medical me-2" aria-hidden="true"></i>Ver cursos
+          </a>
+          <a href="pages/contacto.html" class="btn btn-outline-light btn-lg px-4" title="Contáctanos">
+            <i class="bi bi-envelope me-2" aria-hidden="true"></i>Contáctanos
+          </a>
+        </div>
+        <div class="d-flex justify-content-center gap-3 flex-wrap mt-4">
+          <span class="badge bg-light text-dark px-3 py-2">
+            <i class="bi bi-patch-check me-1" aria-hidden="true"></i>Exactitud y calidad
+          </span>
+          <span class="badge bg-light text-dark px-3 py-2">
+            <i class="bi bi-clock me-1" aria-hidden="true"></i>Respuesta en menos de 24h
+          </span>
+          <span class="badge bg-light text-dark px-3 py-2">
+            <i class="bi bi-person-check me-1" aria-hidden="true"></i>Acompañamiento personalizado
+          </span>
+        </div>
+      </div>
+    </section>
+
+    <!-- CARRUSEL -->
+    <section aria-label="Carrusel de programas destacados">
+      <div id="carruselEnfermeria" class="carousel slide" data-bs-ride="carousel" data-bs-interval="4000">
+        <div class="carousel-indicators">
+          <button type="button" data-bs-target="#carruselEnfermeria" data-bs-slide-to="0"
+                  class="active" aria-current="true" aria-label="Slide 1"></button>
+          <button type="button" data-bs-target="#carruselEnfermeria" data-bs-slide-to="1"
+                  aria-label="Slide 2"></button>
+          <button type="button" data-bs-target="#carruselEnfermeria" data-bs-slide-to="2"
+                  aria-label="Slide 3"></button>
+        </div>
+        <div class="carousel-inner">
+          <div class="carousel-item active">
+            <img src="img/enfermera1.jpg" class="d-block w-100 carousel-img"
+                 alt="Enfermera realizando atención clínica especializada"
+                 title="Cuidado Crítico Avanzado">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+              <h2 class="h5 fw-bold">Cuidado Crítico Avanzado</h2>
+              <p class="small mb-0">Formación especializada en UCI para profesionales de enfermería.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/enfermera2.jpg" class="d-block w-100 carousel-img"
+                 alt="Profesional de enfermería en formación virtual"
+                 title="Formación Virtual de Calidad">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+              <h2 class="h5 fw-bold">Formación 100% Virtual</h2>
+              <p class="small mb-0">Aprende desde cualquier lugar con nuestros programas en línea.</p>
+            </div>
+          </div>
+          <div class="carousel-item">
+            <img src="img/enfermera3.jpg" class="d-block w-100 carousel-img"
+                 alt="Grupo de enfermeras en taller práctico"
+                 title="Certificación Profesional Avalada">
+            <div class="carousel-caption d-none d-md-block bg-dark bg-opacity-50 rounded p-3">
+              <h2 class="h5 fw-bold">Certificación con Validez Nacional</h2>
+              <p class="small mb-0">Certificados avalados con código QR verificable.</p>
+            </div>
+          </div>
+        </div>
+        <button class="carousel-control-prev" type="button"
+                data-bs-target="#carruselEnfermeria" data-bs-slide="prev" aria-label="Anterior">
+          <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        </button>
+        <button class="carousel-control-next" type="button"
+                data-bs-target="#carruselEnfermeria" data-bs-slide="next" aria-label="Siguiente">
+          <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        </button>
+      </div>
+    </section>
+
+    <!-- ESTADÍSTICAS -->
+    <section class="bg-light py-4 border-bottom" aria-label="Estadísticas del sitio">
+      <div class="container">
+        <div class="row text-center g-3">
+          <div class="col-6 col-md-3">
+            <div class="stat-item p-3">
+              <div class="display-6 fw-bold text-primary">+500</div>
+              <div class="text-muted small">Estudiantes graduados</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-item p-3">
+              <div class="display-6 fw-bold text-primary">12</div>
+              <div class="text-muted small">Cursos disponibles</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-item p-3">
+              <div class="display-6 fw-bold text-primary">100%</div>
+              <div class="text-muted small">Certificados válidos</div>
+            </div>
+          </div>
+          <div class="col-6 col-md-3">
+            <div class="stat-item p-3">
+              <div class="display-6 fw-bold text-primary">5★</div>
+              <div class="text-muted small">Valoración promedio</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- QUIÉNES SOMOS -->
+    <section class="py-5" aria-labelledby="titulo-nosotros">
+      <div class="container">
+        <div class="row align-items-center g-4">
+          <div class="col-lg-6">
+            <h2 id="titulo-nosotros" class="fw-bold mb-3">¿Quiénes somos?</h2>
+            <hr class="seccion-separador ms-0">
+            <p class="text-muted">
+              Somos una plataforma educativa especializada en la formación y actualización
+              de profesionales de enfermería. Nuestra misión es brindar educación de calidad,
+              accesible y certificada, para fortalecer el cuidado de la salud en todo el país.
+            </p>
+            <ul class="list-group list-group-flush mt-3">
+              <li class="list-group-item ps-0 border-0 bg-transparent">
+                <i class="bi bi-check-circle-fill text-success me-2" aria-hidden="true"></i>
+                Clases 100% virtuales y asincrónicas
+              </li>
+              <li class="list-group-item ps-0 border-0 bg-transparent">
+                <i class="bi bi-check-circle-fill text-success me-2" aria-hidden="true"></i>
+                Certificados con validez nacional
+              </li>
+              <li class="list-group-item ps-0 border-0 bg-transparent">
+                <i class="bi bi-check-circle-fill text-success me-2" aria-hidden="true"></i>
+                Docentes con experiencia clínica
+              </li>
+              <li class="list-group-item ps-0 border-0 bg-transparent">
+                <i class="bi bi-check-circle-fill text-success me-2" aria-hidden="true"></i>
+                Soporte continuo al estudiante
+              </li>
+            </ul>
+          </div>
+          <aside class="col-lg-6" aria-label="Información destacada">
+            <div class="card border-0 shadow-sm p-4 rounded-4 bg-primary text-white">
+              <div class="card-body text-center">
+                <i class="bi bi-award-fill display-4 mb-3" aria-hidden="true"></i>
+                <h3 class="card-title fw-bold">¿Por qué elegirnos?</h3>
+                <p class="card-text">
+                  Somos líderes en certificación para enfermería online con más de
+                  5 años formando profesionales de la salud con excelencia académica.
+                </p>
+                <a href="pages/servicios.html" class="btn btn-light mt-2" title="Conocer cursos">
+                  <i class="bi bi-arrow-right-circle me-2" aria-hidden="true"></i>Conocer cursos
+                </a>
+              </div>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- GALERÍA -->
+    <section class="py-5 bg-light" aria-labelledby="titulo-galeria">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 id="titulo-galeria" class="fw-bold">Nuestro equipo en acción</h2>
+          <hr class="seccion-separador">
+        </div>
+        <div class="row g-4">
+          <div class="col-sm-6 col-lg-3">
+            <figure class="card border-0 shadow-sm h-100">
+              <img src="img/enfermera1.jpg" class="card-img-top img-fluid"
+                   alt="Enfermera realizando atención al paciente" title="Atención clínica">
+              <figcaption class="card-body text-center">
+                <p class="card-text small text-muted mb-0">Atención clínica</p>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <figure class="card border-0 shadow-sm h-100">
+              <img src="img/enfermera2.jpg" class="card-img-top img-fluid"
+                   alt="Enfermera en formación virtual" title="Formación virtual">
+              <figcaption class="card-body text-center">
+                <p class="card-text small text-muted mb-0">Formación virtual</p>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <figure class="card border-0 shadow-sm h-100">
+              <img src="img/enfermera3.jpg" class="card-img-top img-fluid"
+                   alt="Grupo de enfermeras en taller" title="Talleres prácticos">
+              <figcaption class="card-body text-center">
+                <p class="card-text small text-muted mb-0">Talleres prácticos</p>
+              </figcaption>
+            </figure>
+          </div>
+          <div class="col-sm-6 col-lg-3">
+            <figure class="card border-0 shadow-sm h-100">
+              <img src="img/enfermera4.jpg" class="card-img-top img-fluid"
+                   alt="Enfermera recibiendo certificado" title="Certificación">
+              <figcaption class="card-body text-center">
+                <p class="card-text small text-muted mb-0">Certificación</p>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CURSOS DESTACADOS -->
+    <section class="py-5" aria-labelledby="titulo-cursos">
+      <div class="container">
+        <div class="text-center mb-4">
+          <h2 id="titulo-cursos" class="fw-bold">Cursos destacados</h2>
+          <hr class="seccion-separador">
+        </div>
+        <div class="row g-4">
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <div class="text-primary mb-3">
+                  <i class="bi bi-heart-pulse fs-1" aria-hidden="true"></i>
+                </div>
+                <h3 class="card-title h5 fw-bold">Cuidado Crítico</h3>
+                <p class="card-text text-muted small">
+                  Formación avanzada en UCI y cuidado intensivo para profesionales de enfermería.
+                </p>
+                <a href="pages/servicios.html" class="btn btn-outline-primary btn-sm mt-2"
+                   title="Ver Cuidado Crítico">
+                  Ver más <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <div class="text-primary mb-3">
+                  <i class="bi bi-shield-plus fs-1" aria-hidden="true"></i>
+                </div>
+                <h3 class="card-title h5 fw-bold">Seguridad del Paciente</h3>
+                <p class="card-text text-muted small">
+                  Estrategias y protocolos para garantizar entornos clínicos seguros.
+                </p>
+                <a href="pages/servicios.html" class="btn btn-outline-primary btn-sm mt-2"
+                   title="Ver Seguridad del Paciente">
+                  Ver más <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+          <div class="col-md-4">
+            <div class="card h-100 border-0 shadow-sm rounded-4">
+              <div class="card-body p-4">
+                <div class="text-primary mb-3">
+                  <i class="bi bi-bandaid fs-1" aria-hidden="true"></i>
+                </div>
+                <h3 class="card-title h5 fw-bold">Urgencias y Emergencias</h3>
+                <p class="card-text text-muted small">
+                  Manejo del paciente en estado crítico, triaje y atención prehospitalaria.
+                </p>
+                <a href="pages/servicios.html" class="btn btn-outline-primary btn-sm mt-2"
+                   title="Ver Urgencias y Emergencias">
+                  Ver más <i class="bi bi-arrow-right ms-1" aria-hidden="true"></i>
+                </a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================================================
+       PIE DE PÁGINA
+  ================================================ -->
+  <footer class="py-4 mt-auto" role="contentinfo">
+    <div class="container">
+      <div class="row g-4 align-items-start">
+        <div class="col-md-4">
+          <h4 class="text-white fw-bold mb-2">
+            <i class="bi bi-heart-pulse-fill me-2" aria-hidden="true"></i>
+            Certificaciones Enfermería
+          </h4>
+          <p class="small mb-0">Formando profesionales con excelencia, ética y compromiso.</p>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white fw-semibold mb-2">Navegación</h5>
+          <ul class="list-unstyled mb-0 small">
+            <li><a href="index.html" title="Inicio">Inicio</a></li>
+            <li><a href="pages/servicios.html" title="Servicios">Servicios</a></li>
+            <li><a href="pages/contacto.html" title="Contacto">Contacto</a></li>
+          </ul>
+        </div>
+        <div class="col-md-4">
+          <h5 class="text-white fw-semibold mb-2">Contacto</h5>
+          <address id="direccion" class="small mb-1" style="font-style: normal;">
+            <i class="bi bi-envelope me-2" aria-hidden="true"></i>
+            info@certenfermeria.edu.co<br>
+            <i class="bi bi-telephone me-2" aria-hidden="true"></i>
+            +57 300 000 0000
+          </address>
+        </div>
+      </div>
+      <hr class="border-secondary mt-4">
+      <p class="text-center small mb-0">
+        &copy; <span id="anioActual"></span> Certificaciones de Enfermería Online.
+        Todos los derechos reservados.
+      </p>
+    </div>
+  </footer>
+
+  <!-- Botón flotante WhatsApp -->
+  <a href="https://wa.me/573000000000"
+     target="_blank"
+     rel="noopener noreferrer"
+     class="btn-whatsapp-flotante"
+     title="Chatea con nosotros por WhatsApp"
+     aria-label="Contactar por WhatsApp">
+    <i class="bi bi-whatsapp" aria-hidden="true"></i>
+  </a>
+
+  <!-- Bootstrap JS Bundle -->
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+          integrity="sha384-YvpcrYf0tY3lHB60NNkmXc4s9bIOgUxi8T/jzmVjpSmzV+4rVekd0JXQZ8V8cYW"
+          crossorigin="anonymous">
+  </script>
+
+  <!-- JavaScript de esta página -->
+  <script src="js/index.js"></script>
+
+</body>
+</html>

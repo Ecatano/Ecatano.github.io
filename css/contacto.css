@@ -1,0 +1,168 @@
+
+/* ------------------------------------------------
+   1. ENCABEZADO DE PÁGINA
+   ------------------------------------------------ */
+.page-header {
+  background: linear-gradient(135deg, #1a3a5c 0%, #2196f3 100%);
+  min-height: 200px;
+  display: flex;
+  align-items: center;
+}
+
+.page-header h1 {
+  text-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+  color: #ffffff;
+}
+
+.page-header .lead {
+  color: rgba(255, 255, 255, 0.90);
+}
+
+/* ------------------------------------------------
+   2. FORMULARIO DE CONTACTO
+   ------------------------------------------------ */
+
+/* Borde de enfoque personalizado en los campos */
+.form-control:focus,
+.form-select:focus {
+  border-color: #0d6efd;
+  box-shadow: 0 0 0 0.2rem rgba(13, 110, 253, 0.2);
+}
+
+/* Estilo para campos con error de validación */
+.form-control.is-invalid:focus,
+.form-select.is-invalid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(220, 53, 69, 0.2);
+}
+
+/* Estilo para campos correctamente llenados */
+.form-control.is-valid:focus,
+.form-select.is-valid:focus {
+  box-shadow: 0 0 0 0.2rem rgba(25, 135, 84, 0.2);
+}
+
+/* Transición suave en todos los campos */
+.form-control,
+.form-select {
+  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+/* Icono del input-group con color institucional */
+.input-group-text {
+  background-color: #e8f0fe;
+  border-color: #dee2e6;
+  color: #0d6efd;
+}
+
+/* Hover suave en el botón de enviar */
+.btn-primary {
+  transition: background-color 0.2s ease,
+              transform 0.15s ease,
+              box-shadow 0.2s ease;
+}
+
+.btn-primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 16px rgba(13, 110, 253, 0.35);
+}
+
+/* Botón limpiar */
+.btn-outline-secondary:hover {
+  background-color: #f8f9fa;
+  transform: translateY(-2px);
+  transition: transform 0.15s ease;
+}
+
+/* ------------------------------------------------
+   3. TARJETA DE INFORMACIÓN DE CONTACTO
+   ------------------------------------------------ */
+
+/* Borde superior decorativo */
+.card.rounded-4 {
+  border-top: 4px solid #0d6efd !important;
+  transition: box-shadow 0.3s ease;
+}
+
+.card.rounded-4:hover {
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1) !important;
+}
+
+/* Íconos de información con tamaño consistente */
+.list-unstyled .bi {
+  min-width: 24px;
+}
+
+/* Links de contacto con transición de color */
+.list-unstyled a {
+  transition: color 0.2s ease;
+}
+
+.list-unstyled a:hover {
+  color: #0d6efd !important;
+}
+
+/* ------------------------------------------------
+   4. ALERTA DE ÉXITO
+   ------------------------------------------------ */
+
+/* Animación suave al aparecer la alerta */
+.alert.show {
+  animation: fadeInDown 0.4s ease;
+}
+
+@keyframes fadeInDown {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* ------------------------------------------------
+   5. SECCIÓN DEL MAPA
+   ------------------------------------------------ */
+
+/* Borde y sombra para el iframe del mapa */
+.ratio.rounded-4 {
+  border: 3px solid #dee2e6;
+}
+
+.ratio:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15) !important;
+  transition: box-shadow 0.3s ease;
+}
+
+/* ------------------------------------------------
+   6. RESPONSIVE — AJUSTES MÓVIL
+   ------------------------------------------------ */
+
+@media (max-width: 576px) {
+  .page-header {
+    min-height: 150px;
+    padding: 1.5rem 0;
+  }
+
+  .page-header h1 {
+    font-size: 1.5rem;
+  }
+
+  /* Botones apilados en móvil */
+  .d-flex.gap-3 {
+    flex-direction: column;
+  }
+
+  .d-flex.gap-3 .btn {
+    width: 100%;
+    text-align: center;
+  }
+}
+
+@media (max-width: 768px) {
+  /* Reducir padding del formulario en tablet */
+  .card.rounded-4 {
+    padding: 1.5rem !important;
+  }
+}
